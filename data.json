@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:09:58.121Z",
+  "generatedAt": "2026-11-29T04:02:30.890Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -41,19 +41,6 @@
       }
     },
     {
-      "name": "Addy Osmani",
-      "url": "https://addyosmani.com/",
-      "icon": "icons/addyosmani.com.png",
-      "ok": true,
-      "error": null,
-      "latest": {
-        "title": "Brownfield Agentic Engineering",
-        "url": "https://addyosmani.com/blog/brownfield-agentic-engineering/",
-        "published": "2026-09-14T00:00:00.000Z",
-        "firstSeen": "2026-09-20T19:29:51.266Z"
-      }
-    },
-    {
       "name": "Sam Altman",
       "url": "https://blog.samaltman.com/",
       "icon": "icons/blog.samaltman.com.ico",
@@ -64,19 +51,6 @@
         "url": "https://blog.samaltman.com/2279512",
         "published": "2026-04-10T22:55:13.000Z",
         "firstSeen": "2026-07-05T09:48:58.014Z"
-      }
-    },
-    {
-      "name": "Simon Willison",
-      "url": "https://simonwillison.net/",
-      "icon": "icons/simonwillison.net.ico",
-      "ok": true,
-      "error": null,
-      "latest": {
-        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "published": "2026-11-28T17:45:40.000Z",
-        "firstSeen": "2026-11-28T20:58:30.666Z"
       }
     },
     {
@@ -189,16 +163,6 @@
     "https://scholars-stage.org/did-taiwan-lose-trump/": "2026-07-05T09:48:58.014Z",
     "https://scholars-stage.org/book-notes-stoner-1965/": "2026-07-05T09:48:58.014Z",
     "https://scholars-stage.org/the-eight-tribes-of-trump-and-china/": "2026-07-05T09:48:58.014Z",
-    "https://addyosmani.com/blog/brownfield-agentic-engineering/": "2026-09-20T19:29:51.266Z",
-    "https://addyosmani.com/blog/agentic-skill-decay/": "2026-09-20T19:29:51.266Z",
-    "https://addyosmani.com/blog/audit-your-agent-files/": "2026-09-20T19:29:51.266Z",
-    "https://addyosmani.com/blog/human-judgment-doesnt-leave-the-software/": "2026-08-23T19:38:43.802Z",
-    "https://addyosmani.com/blog/practical-loop-engineering/": "2026-08-23T19:38:43.802Z",
-    "https://addyosmani.com/blog/agentic-code-quality/": "2026-08-23T19:38:43.802Z",
-    "https://addyosmani.com/blog/software-factories/": "2026-07-21T03:49:03.444Z",
-    "https://addyosmani.com/blog/own-the-outer-loop/": "2026-07-16T06:33:22.613Z",
-    "https://addyosmani.com/blog/earning-judgment/": "2026-07-16T06:33:22.613Z",
-    "https://addyosmani.com/blog/career-advice-age-of-agents/": "2026-07-06T21:06:26.845Z",
     "https://blog.samaltman.com/2279512": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/sora-update-number-1": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/sora-2": "2026-07-05T09:48:58.014Z",
@@ -209,16 +173,6 @@
     "https://blog.samaltman.com/reflections": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/gpt-4o": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/what-i-wish-someone-had-told-me": "2026-07-05T09:48:58.014Z",
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "2026-11-28T20:58:30.666Z",
-    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/": "2026-11-29T02:09:58.121Z",
-    "https://simonwillison.net/2026/Nov/27/datasette-charts/": "2026-11-28T03:56:54.390Z",
-    "https://simonwillison.net/2026/Nov/27/datasette-mcp/": "2026-11-28T03:56:54.390Z",
-    "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/": "2026-11-26T19:40:34.468Z",
-    "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/": "2026-11-26T09:36:34.980Z",
-    "https://simonwillison.net/2026/Nov/26/hn-50651685/": "2026-11-26T19:40:34.468Z",
-    "https://simonwillison.net/2026/Nov/25/scott-aaronson/": "2026-11-26T00:27:00.946Z",
-    "https://simonwillison.net/2026/Nov/25/datasette-charts/": "2026-11-26T09:36:34.980Z",
-    "https://simonwillison.net/2026/Nov/24/llm-inflection-points/": "2026-11-25T04:54:33.905Z",
     "https://www.neelnanda.io/blog/mats-apps-9": "2026-07-05T09:48:58.014Z",
     "https://www.neelnanda.io/blog/51-socratic-persuasion": "2026-07-25T15:30:20.181Z",
     "https://www.neelnanda.io/blog/50-strategic-takes": "2026-07-25T15:30:20.181Z",
