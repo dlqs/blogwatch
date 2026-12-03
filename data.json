@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:29:20.946Z",
+  "generatedAt": "2026-12-03T19:32:40.155Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "The One Comment All The Real Effective Altruists Had About “The Altruists”",
-        "url": "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
-        "published": "2026-12-02T06:57:11.000Z",
-        "firstSeen": "2026-12-02T17:29:20.946Z"
+        "title": "The “Project Of Software” Has Always Been Complete",
+        "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
+        "published": "2026-12-03T05:32:29.000Z",
+        "firstSeen": "2026-12-03T19:32:40.155Z"
       }
     },
     {
@@ -34,10 +34,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Why Can’t We See the Cause of our Defeat?",
-        "url": "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/",
-        "published": "2026-11-17T05:00:09.000Z",
-        "firstSeen": "2026-11-17T14:31:05.255Z"
+        "title": "On Human Agency",
+        "url": "https://scholars-stage.org/thoughts-on-human-agency/",
+        "published": "2026-12-03T16:55:30.000Z",
+        "firstSeen": "2026-12-03T19:32:40.155Z"
       }
     },
     {
@@ -73,10 +73,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Democracy in America",
-        "url": "https://patrickcollison.com/dispatches/democracy-in-america",
+        "title": "Civic humanism",
+        "url": "https://patrickcollison.com/dispatches/civic-humanism",
         "published": null,
-        "firstSeen": "2026-11-25T04:54:33.905Z"
+        "firstSeen": "2026-12-03T19:32:40.155Z"
       }
     },
     {
@@ -99,10 +99,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "AWS re:Invent, Structural Security, Containing Agents",
-        "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-        "published": "2026-12-02T11:00:00.000Z",
-        "firstSeen": "2026-12-02T17:29:20.946Z"
+        "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+        "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+        "published": "2026-12-03T11:00:00.000Z",
+        "firstSeen": "2026-12-03T19:32:40.155Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/the-project-of-software-has-always": "2026-12-03T19:32:40.155Z",
     "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective": "2026-12-02T17:29:20.946Z",
     "https://www.astralcodexten.com/p/open-thread-462": "2026-12-01T21:17:45.474Z",
     "https://www.astralcodexten.com/p/book-review-contest-2026-winners": "2026-11-27T22:01:16.712Z",
@@ -152,7 +153,7 @@
     "https://www.astralcodexten.com/p/the-ai-forecasting-agenda": "2026-11-19T22:11:40.729Z",
     "https://www.astralcodexten.com/p/varieties-of-discourseposting": "2026-11-18T14:07:12.629Z",
     "https://www.astralcodexten.com/p/open-thread-460": "2026-11-17T14:31:05.255Z",
-    "https://www.astralcodexten.com/p/vote-in-the-2026-book-review-contest": "2026-11-14T06:32:55.288Z",
+    "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
     "https://scholars-stage.org/china-and-the-future-of-science/": "2026-07-05T09:48:58.014Z",
@@ -162,7 +163,6 @@
     "https://scholars-stage.org/bullets-and-ballots-the-legacy-of-charlie-kirk/": "2026-07-05T09:48:58.014Z",
     "https://scholars-stage.org/did-taiwan-lose-trump/": "2026-07-05T09:48:58.014Z",
     "https://scholars-stage.org/book-notes-stoner-1965/": "2026-07-05T09:48:58.014Z",
-    "https://scholars-stage.org/the-eight-tribes-of-trump-and-china/": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/2279512": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/sora-update-number-1": "2026-07-05T09:48:58.014Z",
     "https://blog.samaltman.com/sora-2": "2026-07-05T09:48:58.014Z",
@@ -183,6 +183,7 @@
     "https://www.neelnanda.io/blog/46-bets-v-outcomes": "2026-07-25T15:30:20.181Z",
     "https://www.neelnanda.io/blog/45-x-risk": "2026-07-25T15:30:20.181Z",
     "https://www.neelnanda.io/blog/44-agency": "2026-07-25T15:30:20.181Z",
+    "https://patrickcollison.com/dispatches/civic-humanism": "2026-12-03T19:32:40.155Z",
     "https://patrickcollison.com/dispatches/democracy-in-america": "2026-11-25T04:54:33.905Z",
     "https://patrickcollison.com/dispatches/post-scarcity-incentives": "2026-11-15T11:03:00.489Z",
     "https://patrickcollison.com/dispatches/two-ai-questions": "2026-11-08T20:31:01.753Z",
@@ -223,6 +224,7 @@
     "https://www.bitsaboutmoney.com/archive/two-americas-one-bank-branch/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/chicago-casino-investment-offering/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/bam-2024-retrospective/": "2026-07-05T15:35:44.955Z",
+    "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/": "2026-12-03T19:32:40.155Z",
     "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/": "2026-12-02T17:29:20.946Z",
     "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/": "2026-12-01T21:17:45.474Z",
     "https://stratechery.com/2026/agentic-commerce-and-cart-construction/": "2026-11-30T11:43:59.727Z",
@@ -232,7 +234,6 @@
     "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/": "2026-11-20T12:59:46.310Z",
     "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/": "2026-11-19T13:19:07.561Z",
     "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/": "2026-11-18T14:07:12.629Z",
-    "https://stratechery.com/2026/apple-permissions-update-the-new-app-paradigm-my-iphone-duo-review/": "2026-11-17T14:31:05.255Z",
     "https://groups.google.com/g/komoroske-updates/c/IrXZy3MjAvk": "2026-12-01T02:21:04.033Z",
     "https://groups.google.com/g/komoroske-updates/c/-7efDD0MvWY": "2026-11-24T00:57:14.710Z",
     "https://groups.google.com/g/komoroske-updates/c/UFyf7gU64oA": "2026-11-16T22:11:39.744Z",
