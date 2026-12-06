@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:53:44.135Z",
+  "generatedAt": "2026-12-06T01:44:26.289Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Among The Giants",
-        "url": "https://www.astralcodexten.com/p/among-the-giants",
-        "published": "2026-12-04T19:48:48.000Z",
-        "firstSeen": "2026-12-05T01:53:44.135Z"
+        "title": "How Could AI Kill All Humans?",
+        "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+        "published": "2026-12-05T20:26:18.000Z",
+        "firstSeen": "2026-12-06T01:44:26.289Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans": "2026-12-06T01:44:26.289Z",
     "https://www.astralcodexten.com/p/among-the-giants": "2026-12-05T01:53:44.135Z",
     "https://www.astralcodexten.com/p/real-americans-on-ai": "2026-12-04T10:16:38.068Z",
     "https://www.astralcodexten.com/p/the-project-of-software-has-always": "2026-12-03T19:32:40.155Z",
@@ -152,7 +153,6 @@
     "https://www.astralcodexten.com/p/anima-bicameral": "2026-11-26T00:27:00.946Z",
     "https://www.astralcodexten.com/p/open-thread-461": "2026-11-24T00:57:14.710Z",
     "https://www.astralcodexten.com/p/suggest-questions-for-the-2027-acxmetaculus": "2026-11-21T23:23:53.212Z",
-    "https://www.astralcodexten.com/p/the-ai-forecasting-agenda": "2026-11-19T22:11:40.729Z",
     "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
