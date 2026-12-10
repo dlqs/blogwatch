@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:14:18.795Z",
+  "generatedAt": "2026-12-10T19:51:16.773Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -99,10 +99,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "iOS and AI, The App Inversion, AI Abstraction",
-        "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-        "published": "2026-12-09T11:00:00.000Z",
-        "firstSeen": "2026-12-09T12:51:48.404Z"
+        "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+        "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+        "published": "2026-12-10T11:00:00.000Z",
+        "firstSeen": "2026-12-10T19:51:16.773Z"
       }
     },
     {
@@ -224,6 +224,7 @@
     "https://www.bitsaboutmoney.com/archive/two-americas-one-bank-branch/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/chicago-casino-investment-offering/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/bam-2024-retrospective/": "2026-07-05T15:35:44.955Z",
+    "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/": "2026-12-10T19:51:16.773Z",
     "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/": "2026-12-09T12:51:48.404Z",
     "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/": "2026-12-08T13:20:23.721Z",
     "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/": "2026-12-07T11:40:52.447Z",
@@ -233,7 +234,6 @@
     "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/": "2026-12-02T17:29:20.946Z",
     "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/": "2026-12-01T21:17:45.474Z",
     "https://stratechery.com/2026/agentic-commerce-and-cart-construction/": "2026-11-30T11:43:59.727Z",
-    "https://stratechery.com/2026/the-individual-exception/": "2026-11-24T11:00:46.348Z",
     "https://groups.google.com/g/komoroske-updates/c/IrXZy3MjAvk": "2026-12-01T02:21:04.033Z",
     "https://groups.google.com/g/komoroske-updates/c/-7efDD0MvWY": "2026-11-24T00:57:14.710Z",
     "https://groups.google.com/g/komoroske-updates/c/UFyf7gU64oA": "2026-11-16T22:11:39.744Z",
