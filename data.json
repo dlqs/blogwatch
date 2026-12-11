@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:51:16.773Z",
+  "generatedAt": "2026-12-11T10:20:07.948Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Three Experiences I Didn’t Learn Anything From",
-        "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
-        "published": "2026-12-09T22:01:26.000Z",
-        "firstSeen": "2026-12-10T04:14:18.795Z"
+        "title": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
+        "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
+        "published": "2026-12-11T01:31:38.000Z",
+        "firstSeen": "2026-12-11T10:20:07.948Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent": "2026-12-11T10:20:07.948Z",
     "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything": "2026-12-10T04:14:18.795Z",
     "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism": "2026-12-09T00:47:37.036Z",
     "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy": "2026-12-08T02:10:19.111Z",
@@ -152,7 +153,6 @@
     "https://www.astralcodexten.com/p/real-americans-on-ai": "2026-12-04T10:16:38.068Z",
     "https://www.astralcodexten.com/p/the-project-of-software-has-always": "2026-12-03T19:32:40.155Z",
     "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective": "2026-12-02T17:29:20.946Z",
-    "https://www.astralcodexten.com/p/open-thread-462": "2026-12-01T21:17:45.474Z",
     "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
