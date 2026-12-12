@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:20:07.948Z",
+  "generatedAt": "2026-12-12T04:16:45.181Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
-        "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
-        "published": "2026-12-11T01:31:38.000Z",
-        "firstSeen": "2026-12-11T10:20:07.948Z"
+        "title": "Questionable Metaphors",
+        "url": "https://www.astralcodexten.com/p/questionable-metaphors",
+        "published": "2026-12-11T23:16:06.000Z",
+        "firstSeen": "2026-12-12T04:16:45.181Z"
       }
     },
     {
@@ -99,10 +99,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
-        "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
-        "published": "2026-12-10T11:00:00.000Z",
-        "firstSeen": "2026-12-10T19:51:16.773Z"
+        "title": "2026.50: Apple, Apps, and AI",
+        "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+        "published": "2026-12-11T18:00:00.000Z",
+        "firstSeen": "2026-12-12T04:16:45.181Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/questionable-metaphors": "2026-12-12T04:16:45.181Z",
     "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent": "2026-12-11T10:20:07.948Z",
     "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything": "2026-12-10T04:14:18.795Z",
     "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism": "2026-12-09T00:47:37.036Z",
@@ -152,7 +153,6 @@
     "https://www.astralcodexten.com/p/among-the-giants": "2026-12-05T01:53:44.135Z",
     "https://www.astralcodexten.com/p/real-americans-on-ai": "2026-12-04T10:16:38.068Z",
     "https://www.astralcodexten.com/p/the-project-of-software-has-always": "2026-12-03T19:32:40.155Z",
-    "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective": "2026-12-02T17:29:20.946Z",
     "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
@@ -224,6 +224,8 @@
     "https://www.bitsaboutmoney.com/archive/two-americas-one-bank-branch/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/chicago-casino-investment-offering/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/bam-2024-retrospective/": "2026-07-05T15:35:44.955Z",
+    "https://stratechery.com/2026/apple-apps-and-ai/": "2026-12-12T04:16:45.181Z",
+    "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/": "2026-12-12T04:16:45.181Z",
     "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/": "2026-12-10T19:51:16.773Z",
     "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/": "2026-12-09T12:51:48.404Z",
     "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/": "2026-12-08T13:20:23.721Z",
@@ -232,8 +234,6 @@
     "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/": "2026-12-04T19:14:27.825Z",
     "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/": "2026-12-03T19:32:40.155Z",
     "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/": "2026-12-02T17:29:20.946Z",
-    "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/": "2026-12-01T21:17:45.474Z",
-    "https://stratechery.com/2026/agentic-commerce-and-cart-construction/": "2026-11-30T11:43:59.727Z",
     "https://groups.google.com/g/komoroske-updates/c/IrXZy3MjAvk": "2026-12-01T02:21:04.033Z",
     "https://groups.google.com/g/komoroske-updates/c/-7efDD0MvWY": "2026-11-24T00:57:14.710Z",
     "https://groups.google.com/g/komoroske-updates/c/UFyf7gU64oA": "2026-11-16T22:11:39.744Z",
