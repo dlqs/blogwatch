@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:44:44.450Z",
+  "generatedAt": "2026-12-15T12:44:40.657Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Questionable Metaphors",
-        "url": "https://www.astralcodexten.com/p/questionable-metaphors",
-        "published": "2026-12-11T23:16:06.000Z",
-        "firstSeen": "2026-12-12T04:16:45.181Z"
+        "title": "Open Thread 464",
+        "url": "https://www.astralcodexten.com/p/open-thread-464",
+        "published": "2026-12-15T02:05:14.000Z",
+        "firstSeen": "2026-12-15T12:44:40.657Z"
       }
     },
     {
@@ -99,10 +99,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "AI Computers",
-        "url": "https://stratechery.com/2026/ai-computers/",
-        "published": "2026-12-14T11:45:43.000Z",
-        "firstSeen": "2026-12-14T15:44:44.450Z"
+        "title": "The Lakers RSN Deal, The MLB Lockout",
+        "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+        "published": "2026-12-15T11:00:00.000Z",
+        "firstSeen": "2026-12-15T12:44:40.657Z"
       }
     },
     {
@@ -112,10 +112,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Bits and Bobs 11/30/26",
-        "url": "https://groups.google.com/g/komoroske-updates/c/IrXZy3MjAvk",
+        "title": "Bits and Bobs 12/14/26",
+        "url": "https://groups.google.com/g/komoroske-updates/c/EF-2GvWyOXI",
         "published": null,
-        "firstSeen": "2026-12-01T02:21:04.033Z"
+        "firstSeen": "2026-12-15T12:44:40.657Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/open-thread-464": "2026-12-15T12:44:40.657Z",
     "https://www.astralcodexten.com/p/questionable-metaphors": "2026-12-12T04:16:45.181Z",
     "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent": "2026-12-11T10:20:07.948Z",
     "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything": "2026-12-10T04:14:18.795Z",
@@ -152,7 +153,6 @@
     "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans": "2026-12-06T01:44:26.289Z",
     "https://www.astralcodexten.com/p/among-the-giants": "2026-12-05T01:53:44.135Z",
     "https://www.astralcodexten.com/p/real-americans-on-ai": "2026-12-04T10:16:38.068Z",
-    "https://www.astralcodexten.com/p/the-project-of-software-has-always": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
@@ -224,6 +224,7 @@
     "https://www.bitsaboutmoney.com/archive/two-americas-one-bank-branch/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/chicago-casino-investment-offering/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/bam-2024-retrospective/": "2026-07-05T15:35:44.955Z",
+    "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/": "2026-12-15T12:44:40.657Z",
     "https://stratechery.com/2026/ai-computers/": "2026-12-14T15:44:44.450Z",
     "https://stratechery.com/2026/apple-apps-and-ai/": "2026-12-12T04:16:45.181Z",
     "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/": "2026-12-12T04:16:45.181Z",
@@ -233,7 +234,7 @@
     "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/": "2026-12-07T11:40:52.447Z",
     "https://stratechery.com/2026/agent-questions/": "2026-12-04T19:14:27.825Z",
     "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/": "2026-12-04T19:14:27.825Z",
-    "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/": "2026-12-03T19:32:40.155Z",
+    "https://groups.google.com/g/komoroske-updates/c/EF-2GvWyOXI": "2026-12-15T12:44:40.657Z",
     "https://groups.google.com/g/komoroske-updates/c/IrXZy3MjAvk": "2026-12-01T02:21:04.033Z",
     "https://groups.google.com/g/komoroske-updates/c/-7efDD0MvWY": "2026-11-24T00:57:14.710Z",
     "https://groups.google.com/g/komoroske-updates/c/UFyf7gU64oA": "2026-11-16T22:11:39.744Z",
@@ -263,7 +264,6 @@
     "https://groups.google.com/g/komoroske-updates/c/VCJllOwkW3A": "2026-07-05T15:35:44.955Z",
     "https://groups.google.com/g/komoroske-updates/c/TjxhteaCEAc": "2026-07-05T15:35:44.955Z",
     "https://groups.google.com/g/komoroske-updates/c/iqpYeJG2Kok": "2026-07-05T15:35:44.955Z",
-    "https://groups.google.com/g/komoroske-updates/c/BJvWxE1TXe4": "2026-07-05T15:35:44.955Z",
     "https://www.paulgraham.com/powerful.html": "2026-09-13T16:22:50.809Z",
     "https://www.paulgraham.com/prepare.html": "2026-08-25T01:54:17.844Z",
     "https://www.paulgraham.com/earn.html": "2026-09-06T09:28:31.080Z",
