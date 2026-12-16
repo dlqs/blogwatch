@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:44:40.657Z",
+  "generatedAt": "2026-12-16T06:36:51.019Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Open Thread 464",
-        "url": "https://www.astralcodexten.com/p/open-thread-464",
-        "published": "2026-12-15T02:05:14.000Z",
-        "firstSeen": "2026-12-15T12:44:40.657Z"
+        "title": "Why Catholic Conversions In Tech?",
+        "url": "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
+        "published": "2026-12-16T02:03:33.000Z",
+        "firstSeen": "2026-12-16T06:36:51.019Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech": "2026-12-16T06:36:51.019Z",
     "https://www.astralcodexten.com/p/open-thread-464": "2026-12-15T12:44:40.657Z",
     "https://www.astralcodexten.com/p/questionable-metaphors": "2026-12-12T04:16:45.181Z",
     "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent": "2026-12-11T10:20:07.948Z",
@@ -152,7 +153,6 @@
     "https://www.astralcodexten.com/p/open-thread-463": "2026-12-07T01:54:31.141Z",
     "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans": "2026-12-06T01:44:26.289Z",
     "https://www.astralcodexten.com/p/among-the-giants": "2026-12-05T01:53:44.135Z",
-    "https://www.astralcodexten.com/p/real-americans-on-ai": "2026-12-04T10:16:38.068Z",
     "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
