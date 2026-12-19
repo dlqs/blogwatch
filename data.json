@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:10:50.718Z",
+  "generatedAt": "2026-12-19T00:35:27.114Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -21,10 +21,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "Load-Bearing",
-        "url": "https://www.astralcodexten.com/p/load-bearing",
-        "published": "2026-12-17T22:42:33.000Z",
-        "firstSeen": "2026-12-17T22:50:49.160Z"
+        "title": "ACX Survey Results 2026",
+        "url": "https://www.astralcodexten.com/p/acx-survey-results-2026",
+        "published": "2026-12-18T22:13:43.000Z",
+        "firstSeen": "2026-12-19T00:35:27.114Z"
       }
     },
     {
@@ -143,6 +143,7 @@
     "https://danluu.com/benchpocalypse/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/pl-tokens/": "2026-10-13T22:49:32.862Z",
     "https://danluu.com/exercise-7/": "2026-10-13T22:49:32.862Z",
+    "https://www.astralcodexten.com/p/acx-survey-results-2026": "2026-12-19T00:35:27.114Z",
     "https://www.astralcodexten.com/p/load-bearing": "2026-12-17T22:50:49.160Z",
     "https://www.astralcodexten.com/p/supplements-ive-stuck-with": "2026-12-17T06:00:46.574Z",
     "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech": "2026-12-16T06:36:51.019Z",
@@ -152,7 +153,6 @@
     "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything": "2026-12-10T04:14:18.795Z",
     "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism": "2026-12-09T00:47:37.036Z",
     "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy": "2026-12-08T02:10:19.111Z",
-    "https://www.astralcodexten.com/p/open-thread-463": "2026-12-07T01:54:31.141Z",
     "https://scholars-stage.org/thoughts-on-human-agency/": "2026-12-03T19:32:40.155Z",
     "https://scholars-stage.org/why-cant-we-see-the-cause-of-our-defeat/": "2026-11-17T14:31:05.255Z",
     "https://scholars-stage.org/the-cure-for-cancer-is-not-a-pure-math-benchmark/": "2026-09-19T05:58:38.671Z",
