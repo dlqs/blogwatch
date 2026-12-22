@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:31:06.881Z",
+  "generatedAt": "2026-12-22T16:52:50.407Z",
   "blogs": [
     {
       "name": "Dan Luu",
@@ -99,10 +99,10 @@
       "ok": true,
       "error": null,
       "latest": {
-        "title": "The 2026 Stratechery Year in Review",
-        "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
-        "published": "2026-12-21T11:00:00.000Z",
-        "firstSeen": "2026-12-21T19:05:31.534Z"
+        "title": "Winter Break: December 22nd to January 4th",
+        "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+        "published": "2026-12-22T15:04:04.000Z",
+        "firstSeen": "2026-12-22T16:52:50.407Z"
       }
     },
     {
@@ -225,6 +225,7 @@
     "https://www.bitsaboutmoney.com/archive/two-americas-one-bank-branch/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/chicago-casino-investment-offering/": "2026-07-05T15:35:44.955Z",
     "https://www.bitsaboutmoney.com/archive/bam-2024-retrospective/": "2026-07-05T15:35:44.955Z",
+    "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/": "2026-12-22T16:52:50.407Z",
     "https://stratechery.com/2026/the-2026-stratechery-year-in-review/": "2026-12-21T19:05:31.534Z",
     "https://stratechery.com/2026/widgets-and-workbenches/": "2026-12-18T21:10:50.718Z",
     "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/": "2026-12-18T16:18:06.981Z",
@@ -234,7 +235,6 @@
     "https://stratechery.com/2026/ai-computers/": "2026-12-14T15:44:44.450Z",
     "https://stratechery.com/2026/apple-apps-and-ai/": "2026-12-12T04:16:45.181Z",
     "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/": "2026-12-12T04:16:45.181Z",
-    "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/": "2026-12-10T19:51:16.773Z",
     "https://groups.google.com/g/komoroske-updates/c/UK6v6r14GQA": "2026-12-22T01:31:06.881Z",
     "https://groups.google.com/g/komoroske-updates/c/EF-2GvWyOXI": "2026-12-15T12:44:40.657Z",
     "https://groups.google.com/g/komoroske-updates/c/IrXZy3MjAvk": "2026-12-01T02:21:04.033Z",
